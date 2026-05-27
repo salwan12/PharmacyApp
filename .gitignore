@@ -1,0 +1,13 @@
+# Angular
+pharmacy-app/node_modules/
+pharmacy-app/dist/
+pharmacy-app/.angular/
+
+# .NET
+PharmacyApi/bin/
+PharmacyApi/obj/
+PharmacyApi/.vs/
+
+# OS
+.DS_Store
+Thumbs.db

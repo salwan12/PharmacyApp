@@ -1,0 +1,21 @@
+<div class="app-shell">
+  <header class="app-header">
+    <div class="logo">
+      <div class="logo-icon">
+        <span class="cross-h"></span>
+        <span class="cross-v"></span>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">ABC</span><span class="logo-sub"> Pharmacy</span>
+      </div>
+    </div>
+    <nav>
+      <a routerLink="/medicines" routerLinkActive="active">Medicines</a>
+      <a routerLink="/add-medicine" routerLinkActive="active">Add Medicine</a>
+      <a routerLink="/sales" routerLinkActive="active">Sales Records</a>
+    </nav>
+  </header>
+  <main class="app-main">
+    <router-outlet></router-outlet>
+  </main>
+</div>

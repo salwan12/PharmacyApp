@@ -1,0 +1,137 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Paracetamol",
+    "Notes": "",
+    "ExpiryDate": "2028-06-27T00:00:00",
+    "Quantity": 1,
+    "Price": 50,
+    "Brand": "GSK"
+  },
+  {
+    "Id": 2,
+    "FullName": "Minoxidil 5 %",
+    "Notes": "",
+    "ExpiryDate": "2026-05-27T00:00:00",
+    "Quantity": 13,
+    "Price": 990,
+    "Brand": "Cipla"
+  },
+  {
+    "Id": 3,
+    "FullName": "Librax",
+    "Notes": "",
+    "ExpiryDate": "2028-09-27T00:00:00",
+    "Quantity": 50,
+    "Price": 120,
+    "Brand": "intas"
+  },
+  {
+    "Id": 4,
+    "FullName": "ORS",
+    "Notes": "Helps in dehydration",
+    "ExpiryDate": "2026-05-27T00:00:00",
+    "Quantity": 70,
+    "Price": 20,
+    "Brand": "Mankind"
+  },
+  {
+    "Id": 5,
+    "FullName": "Desprine",
+    "Notes": "",
+    "ExpiryDate": "2028-10-17T00:00:00",
+    "Quantity": 61,
+    "Price": 45,
+    "Brand": "GSK"
+  },
+  {
+    "Id": 6,
+    "FullName": "Amoxicillin 500mg",
+    "Notes": "Antibiotic, complete full course",
+    "ExpiryDate": "2027-03-15T00:00:00",
+    "Quantity": 108,
+    "Price": 85,
+    "Brand": "Cipla"
+  },
+  {
+    "Id": 7,
+    "FullName": "Pantoprazole 40mg",
+    "Notes": "Take before meals for acidity",
+    "ExpiryDate": "2028-01-20T00:00:00",
+    "Quantity": 193,
+    "Price": 65,
+    "Brand": "Sun Pharma"
+  },
+  {
+    "Id": 8,
+    "FullName": "Metformin 500mg",
+    "Notes": "For diabetes management",
+    "ExpiryDate": "2027-08-10T00:00:00",
+    "Quantity": 138,
+    "Price": 30,
+    "Brand": "Mankind"
+  },
+  {
+    "Id": 9,
+    "FullName": "Cetirizine 10mg",
+    "Notes": "For allergies and hay fever",
+    "ExpiryDate": "2028-04-30T00:00:00",
+    "Quantity": 167,
+    "Price": 25,
+    "Brand": "Cipla"
+  },
+  {
+    "Id": 10,
+    "FullName": "Azithromycin 500mg",
+    "Notes": "Antibiotic, 3-day course",
+    "ExpiryDate": "2027-11-05T00:00:00",
+    "Quantity": 78,
+    "Price": 110,
+    "Brand": "Alkem"
+  },
+  {
+    "Id": 11,
+    "FullName": "Atorvastatin 10mg",
+    "Notes": "For cholesterol management",
+    "ExpiryDate": "2028-07-18T00:00:00",
+    "Quantity": 123,
+    "Price": 75,
+    "Brand": "Sun Pharma"
+  },
+  {
+    "Id": 12,
+    "FullName": "Ibuprofen 400mg",
+    "Notes": "Pain and fever relief, take with food",
+    "ExpiryDate": "2027-12-22T00:00:00",
+    "Quantity": 160,
+    "Price": 35,
+    "Brand": "Mankind"
+  },
+  {
+    "Id": 13,
+    "FullName": "Omeprazole 20mg",
+    "Notes": "For acid reflux and ulcers",
+    "ExpiryDate": "2028-02-14T00:00:00",
+    "Quantity": 211,
+    "Price": 55,
+    "Brand": "intas"
+  },
+  {
+    "Id": 14,
+    "FullName": "Ondansetron 4mg",
+    "Notes": "For nausea and vomiting",
+    "ExpiryDate": "2027-06-09T00:00:00",
+    "Quantity": 75,
+    "Price": 90,
+    "Brand": "Cipla"
+  },
+  {
+    "Id": 15,
+    "FullName": "Vitamin D3 60000 IU",
+    "Notes": "Weekly dose for Vitamin D deficiency",
+    "ExpiryDate": "2028-09-01T00:00:00",
+    "Quantity": 92,
+    "Price": 140,
+    "Brand": "Alkem"
+  }
+]

@@ -1,0 +1,38 @@
+.list-page h2 { margin-bottom: 1.5rem; color: #1a3c5e; font-size: 1.6rem; }
+.search-bar { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+.search-bar input {
+  flex: 1; max-width: 360px; padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc; border-radius: 4px; font-size: 0.95rem;
+}
+.legend { display: flex; gap: 1rem; margin-bottom: 0.75rem; }
+.legend-item {
+  padding: 0.25rem 0.75rem; border-radius: 4px; font-size: 0.85rem; font-weight: 600;
+}
+.legend-item.red { background: #f8d7da; color: #721c24; }
+.legend-item.yellow { background: #fff3cd; color: #856404; }
+.table-wrapper { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+th { background: #1a3c5e; color: white; padding: 0.75rem 1rem; text-align: left; font-size: 0.9rem; }
+td { padding: 0.65rem 1rem; border-bottom: 1px solid #e9ecef; font-size: 0.92rem; }
+tr:last-child td { border-bottom: none; }
+tr:hover { filter: brightness(0.97); }
+tr.row-red { background: #f8d7da; }
+tr.row-yellow { background: #fff3cd; }
+.sale-cell { display: flex; align-items: center; gap: 0.4rem; }
+.qty-input { width: 60px; padding: 0.3rem; border: 1px solid #ccc; border-radius: 4px; text-align: center; }
+.no-data { text-align: center; color: #888; padding: 2rem; }
+.alert { padding: 0.75rem 1rem; border-radius: 4px; margin-bottom: 1rem; }
+.alert-success { background: #d4edda; color: #155724; }
+.alert-error { background: #f8d7da; color: #721c24; }
+.btn-primary { background: #1a3c5e; color: white; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; }
+.btn-primary:hover { background: #2a5c8e; }
+.btn-secondary { background: #6c757d; color: white; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; }
+.btn-sale { background: #28a745; color: white; border: none; padding: 0.3rem 0.6rem; border-radius: 4px; cursor: pointer; font-size: 0.85rem; }
+.btn-sale:hover { background: #218838; }
+.btn-sale:disabled { background: #aaa; cursor: not-allowed; }
+.pagination { display: flex; align-items: center; gap: 0.35rem; margin-top: 1rem; flex-wrap: wrap; }
+.page-btn { min-width: 34px; height: 34px; padding: 0 0.5rem; border: 1px solid #ccc; background: white; border-radius: 4px; cursor: pointer; font-size: 0.9rem; }
+.page-btn:hover:not(:disabled) { background: #e9ecef; }
+.page-btn.active { background: #1a3c5e; color: white; border-color: #1a3c5e; font-weight: 600; }
+.page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.page-info { margin-left: 0.5rem; font-size: 0.85rem; color: #6c757d; }

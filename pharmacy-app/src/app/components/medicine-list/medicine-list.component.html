@@ -1,0 +1,70 @@
+<div class="list-page">
+  <h2>Medicine Inventory</h2>
+
+  <div class="search-bar">
+    <input
+      type="text"
+      [(ngModel)]="searchQuery"
+      (keyup.enter)="onSearch()"
+      placeholder="Search by medicine name..."
+    />
+    <button (click)="onSearch()" class="btn-primary">Search</button>
+    <button (click)="clearSearch()" class="btn-secondary">Clear</button>
+  </div>
+
+  <div *ngIf="message" [class]="'alert alert-' + messageType">{{ message }}</div>
+
+  <div class="legend">
+    <span class="legend-item red">Expiry &lt; 30 days</span>
+    <span class="legend-item yellow">Stock &lt; 10 units</span>
+  </div>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Full Name</th>
+          <th>Brand</th>
+          <th>Expiry Date</th>
+          <th>Quantity</th>
+          <th>Price (₹)</th>
+          <th>Record Sale</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let medicine of pagedMedicines" [class]="getRowClass(medicine)">
+          <td>{{ medicine.fullName }}</td>
+          <td>{{ medicine.brand }}</td>
+          <td>{{ medicine.expiryDate | date:'dd/MM/yyyy' }}</td>
+          <td>{{ medicine.quantity }}</td>
+          <td>{{ medicine.price | currency:'INR':'symbol':'1.0-0' }}</td>
+          <td class="sale-cell">
+            <input
+              type="number"
+              min="1"
+              [max]="medicine.quantity"
+              [(ngModel)]="saleQuantities[medicine.id]"
+              class="qty-input"
+            />
+            <button (click)="recordSale(medicine)" class="btn-sale" [disabled]="medicine.quantity === 0">Sell</button>
+          </td>
+        </tr>
+        <tr *ngIf="medicines.length === 0">
+          <td colspan="6" class="no-data">No medicines found.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="pagination" *ngIf="totalPages > 1">
+    <button class="page-btn" (click)="goToPage(currentPage - 1)" [disabled]="currentPage === 1">&#8249;</button>
+    <button
+      *ngFor="let p of pages"
+      class="page-btn"
+      [class.active]="p === currentPage"
+      (click)="goToPage(p)"
+    >{{ p }}</button>
+    <button class="page-btn" (click)="goToPage(currentPage + 1)" [disabled]="currentPage === totalPages">&#8250;</button>
+    <span class="page-info">Page {{ currentPage }} of {{ totalPages }}</span>
+  </div>
+</div>

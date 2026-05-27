@@ -1,0 +1,119 @@
+[
+  {
+    "Id": 1,
+    "MedicineId": 2,
+    "MedicineName": "Minoxidil 5 %",
+    "QuantitySold": 4,
+    "UnitPrice": 990,
+    "TotalAmount": 3960,
+    "SaleDate": "2026-05-27T09:13:11.5970177Z"
+  },
+  {
+    "Id": 2,
+    "MedicineId": 2,
+    "MedicineName": "Minoxidil 5 %",
+    "QuantitySold": 8,
+    "UnitPrice": 990,
+    "TotalAmount": 7920,
+    "SaleDate": "2026-05-27T09:14:46.8386418Z"
+  },
+  {
+    "Id": 3,
+    "MedicineId": 4,
+    "MedicineName": "ORS",
+    "QuantitySold": 30,
+    "UnitPrice": 20,
+    "TotalAmount": 600,
+    "SaleDate": "2026-05-27T09:25:53.3510533Z"
+  },
+  {
+    "Id": 4,
+    "MedicineId": 5,
+    "MedicineName": "Desprine",
+    "QuantitySold": 39,
+    "UnitPrice": 45,
+    "TotalAmount": 1755,
+    "SaleDate": "2026-05-27T09:29:43.5812757Z"
+  },
+  {
+    "Id": 5,
+    "MedicineId": 6,
+    "MedicineName": "Amoxicillin 500mg",
+    "QuantitySold": 12,
+    "UnitPrice": 85,
+    "TotalAmount": 1020,
+    "SaleDate": "2026-05-27T09:35:47.9930953Z"
+  },
+  {
+    "Id": 6,
+    "MedicineId": 7,
+    "MedicineName": "Pantoprazole 40mg",
+    "QuantitySold": 7,
+    "UnitPrice": 65,
+    "TotalAmount": 455,
+    "SaleDate": "2026-05-27T09:35:50.2714738Z"
+  },
+  {
+    "Id": 7,
+    "MedicineId": 8,
+    "MedicineName": "Metformin 500mg",
+    "QuantitySold": 12,
+    "UnitPrice": 30,
+    "TotalAmount": 360,
+    "SaleDate": "2026-05-27T09:35:54.4686611Z"
+  },
+  {
+    "Id": 8,
+    "MedicineId": 9,
+    "MedicineName": "Cetirizine 10mg",
+    "QuantitySold": 13,
+    "UnitPrice": 25,
+    "TotalAmount": 325,
+    "SaleDate": "2026-05-27T09:35:58.3629418Z"
+  },
+  {
+    "Id": 9,
+    "MedicineId": 10,
+    "MedicineName": "Azithromycin 500mg",
+    "QuantitySold": 12,
+    "UnitPrice": 110,
+    "TotalAmount": 1320,
+    "SaleDate": "2026-05-27T09:36:00.7054714Z"
+  },
+  {
+    "Id": 10,
+    "MedicineId": 15,
+    "MedicineName": "Vitamin D3 60000 IU",
+    "QuantitySold": 8,
+    "UnitPrice": 140,
+    "TotalAmount": 1120,
+    "SaleDate": "2026-05-27T09:36:04.4115954Z"
+  },
+  {
+    "Id": 11,
+    "MedicineId": 13,
+    "MedicineName": "Omeprazole 20mg",
+    "QuantitySold": 8,
+    "UnitPrice": 55,
+    "TotalAmount": 440,
+    "SaleDate": "2026-05-27T09:36:06.8684935Z"
+  },
+  {
+    "Id": 12,
+    "MedicineId": 13,
+    "MedicineName": "Omeprazole 20mg",
+    "QuantitySold": 1,
+    "UnitPrice": 55,
+    "TotalAmount": 55,
+    "SaleDate": "2026-05-27T09:36:09.1211132Z"
+  },
+  {
+    "Id": 13,
+    "MedicineId": 11,
+    "MedicineName": "Atorvastatin 10mg",
+    "QuantitySold": 7,
+    "UnitPrice": 75,
+    "TotalAmount": 525,
+    "SaleDate": "2026-05-27T09:36:11.9334812Z"
+  }
+]

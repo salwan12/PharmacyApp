@@ -1,0 +1,53 @@
+<div class="sales-page">
+  <h2>Sales Records</h2>
+  <div class="summary">
+    <div class="stat-card">
+      <div class="stat-label">Total Transactions</div>
+      <div class="stat-value">{{ sales.length }}</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Total Revenue</div>
+      <div class="stat-value">{{ totalRevenue | currency:'INR':'symbol':'1.0-0' }}</div>
+    </div>
+  </div>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Medicine</th>
+          <th>Qty Sold</th>
+          <th>Unit Price (₹)</th>
+          <th>Total (₹)</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let sale of pagedSales">
+          <td>{{ sale.id }}</td>
+          <td>{{ sale.medicineName }}</td>
+          <td>{{ sale.quantitySold }}</td>
+          <td>{{ sale.unitPrice | currency:'INR':'symbol':'1.0-0' }}</td>
+          <td><strong>{{ sale.totalAmount | currency:'INR':'symbol':'1.0-0' }}</strong></td>
+          <td>{{ sale.saleDate | date:'dd/MM/yyyy HH:mm' }}</td>
+        </tr>
+        <tr *ngIf="sales.length === 0">
+          <td colspan="6" class="no-data">No sales recorded yet.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="pagination" *ngIf="totalPages > 1">
+    <button class="page-btn" (click)="goToPage(currentPage - 1)" [disabled]="currentPage === 1">&#8249;</button>
+    <button
+      *ngFor="let p of pages"
+      class="page-btn"
+      [class.active]="p === currentPage"
+      (click)="goToPage(p)"
+    >{{ p }}</button>
+    <button class="page-btn" (click)="goToPage(currentPage + 1)" [disabled]="currentPage === totalPages">&#8250;</button>
+    <span class="page-info">Page {{ currentPage }} of {{ totalPages }}</span>
+  </div>
+</div>

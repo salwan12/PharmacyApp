@@ -1,0 +1,18 @@
+.add-page h2 { margin-bottom: 1.5rem; color: #1a3c5e; font-size: 1.6rem; }
+.medicine-form { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); max-width: 800px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.25rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.35rem; }
+.form-group label { font-weight: 600; font-size: 0.9rem; color: #444; }
+.form-group input, .form-group textarea {
+  padding: 0.55rem 0.75rem; border: 1px solid #ccc; border-radius: 4px;
+  font-size: 0.95rem; font-family: inherit;
+}
+.form-group input:focus, .form-group textarea:focus { outline: none; border-color: #1a3c5e; }
+.error { color: #dc3545; font-size: 0.8rem; }
+.form-actions { display: flex; gap: 1rem; margin-top: 1.5rem; }
+.alert { padding: 0.75rem 1rem; border-radius: 4px; margin-bottom: 1rem; }
+.alert-success { background: #d4edda; color: #155724; }
+.alert-error { background: #f8d7da; color: #721c24; }
+.btn-primary { background: #1a3c5e; color: white; border: none; padding: 0.6rem 1.5rem; border-radius: 4px; cursor: pointer; font-size: 0.95rem; }
+.btn-primary:hover { background: #2a5c8e; }
+.btn-secondary { background: #6c757d; color: white; border: none; padding: 0.6rem 1.5rem; border-radius: 4px; cursor: pointer; font-size: 0.95rem; }
